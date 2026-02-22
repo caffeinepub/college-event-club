@@ -1,0 +1,136 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-22T07:12:19.517Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 8,
+    "implemented": 7,
+    "items": [
+      {
+        "id": "REQ-11",
+        "summary": "Update the hero section to reflect a department-level quiz competition instead of a campus-wide club, changing branding from 'Campus Events Club' to department-specific quiz event branding",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Hero.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Hero.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Replace the About section with quiz competition details describing the 3-round format",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/About.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/About.tsx"
+        ]
+      },
+      {
+        "id": "REQ-13",
+        "summary": "Add a prize distribution section displaying 1st place: 1500rs, 2nd place: 700rs with clear visual hierarchy",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/PrizeSection.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/PrizeSection.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-14",
+        "summary": "Update the registration form to include a payment step requiring 20rs registration fee payment with QR code scanner support for payment verification",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Registration.tsx",
+          "frontend/src/components/PaymentScanner.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Registration.tsx",
+          "frontend/src/components/PaymentScanner.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-15",
+        "summary": "Update backend Registration data model to include payment status and payment verification fields",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-16",
+        "summary": "Update contact section with coordinator email: divyasri@gmail.com, phone: 7670936191, and location: Lab 402, IIT",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Contact.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Contact.tsx"
+        ]
+      },
+      {
+        "id": "REQ-17",
+        "summary": "Remove or repurpose the Weekly Events section since this is a single quiz competition event, not multiple recurring events",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-18",
+        "summary": "Remove social media links from the contact section as they are not relevant for a department quiz event",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Contact.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Contact.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "build-request.json",
+    "build-template/README.md",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/public/assets/generated/payment-qr.dim_300x300.png",
+    "frontend/public/assets/generated/prize-icon.dim_200x200.png",
+    "frontend/public/assets/generated/quiz-banner.dim_1200x400.png",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/camera/useCamera.ts",
+    "frontend/src/components/About.tsx",
+    "frontend/src/components/Contact.tsx",
+    "frontend/src/components/Hero.tsx",
+    "frontend/src/components/PaymentScanner.tsx",
+    "frontend/src/components/PrizeSection.tsx",
+    "frontend/src/components/Registration.tsx",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useRegistration.ts",
+    "frontend/src/qr-code/useQRScanner.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Department-level quiz competition website with three rounds, prize distribution (1st: 1500rs, 2nd: 700rs), and payment-integrated registration system (20rs fee per participant). Dark theme with blue highlights.",
+  "architectural_notes": [
+    "Dark theme with blue highlights as primary color scheme",
+    "Mobile-first responsive design approach",
+    "Department-level event focused on quiz competition, not campus-wide club",
+    "Payment gateway integration required for 20rs registration fee",
+    "QR code scanner functionality for payment verification"
+  ],
+  "known_issues": [],
+  "isFixRequest": true,
+  "imageRequirements": "## Required Images\n- Quiz competition banner image showing quiz theme with rounds concept (quiz-banner.dim_1200x400.png)\n- QR code placeholder for payment scanning (payment-qr.dim_300x300.png)\n- Prize trophy or medal icon for prize section (prize-icon.dim_200x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-displaying-the-event-club-name-college-name-and-an-upcoming-event-banner-image",
+      "title": "Create a hero section displaying the event club name, college name, and an upcoming event banner image",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-section-that-explains-the-club-s-purpose-and-mission",
+      "title": "Create an About section that explains the club's purpose and mission",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-weekly-events-section-that-displays-a-list-of-events-with-the-ability-to-add-new-events",
+      "title": "Implement a Weekly Events section that displays a list of events with the ability to add new events",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-each-event-card-must-display-event-title-date-short-description-poster-image-and-a-register-button",
+      "title": "Each event card must display event title, date, short description, poster image, and a Register button",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-registration-form-with-fields-for-name-email-phone-and-department",
+      "title": "Implement a registration form with fields for Name, Email, Phone, and Department",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-gallery-section-that-displays-photos-from-past-events",
+      "title": "Create a Gallery section that displays photos from past events",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-section-displaying-coordinator-details-and-social-media-links",
+      "title": "Create a Contact section displaying coordinator details and social media links",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-dark-theme-with-blue-highlights-throughout-the-website-ensuring-a-clean-modern-college-friendly-aesthetic-that-is-fully-mobile-responsive",
+      "title": "Apply a dark theme with blue highlights throughout the website, ensuring a clean, modern, college-friendly aesthetic that is fully mobile responsive",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-hero-section-to-reflect-a-department-level-quiz-competition-instead-of-a-campus-wide-club-changing-branding-from-campus-events-club-to-department-specific-quiz-event-branding",
+      "title": "Update the hero section to reflect a department-level quiz competition instead of a campus-wide club, changing branding from 'Campus Events Club' to department-specific quiz event branding",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-about-section-with-quiz-competition-details-describing-the-3-round-format",
+      "title": "Replace the About section with quiz competition details describing the 3-round format",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-prize-distribution-section-displaying-1st-place-1500rs-2nd-place-700rs-with-clear-visual-hierarchy",
+      "title": "Add a prize distribution section displaying 1st place: 1500rs, 2nd place: 700rs with clear visual hierarchy",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-registration-form-to-include-a-payment-step-requiring-20rs-registration-fee-payment-with-qr-code-scanner-support-for-payment-verification",
+      "title": "Update the registration form to include a payment step requiring 20rs registration fee payment with QR code scanner support for payment verification",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-contact-section-with-coordinator-email-divyasri-gmail-com-phone-7670936191-and-location-lab-402-iit",
+      "title": "Update contact section with coordinator email: divyasri@gmail.com, phone: 7670936191, and location: Lab 402, IIT",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-or-repurpose-the-weekly-events-section-since-this-is-a-single-quiz-competition-event-not-multiple-recurring-events",
+      "title": "Remove or repurpose the Weekly Events section since this is a single quiz competition event, not multiple recurring events",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-social-media-links-from-the-contact-section-as-they-are-not-relevant-for-a-department-quiz-event",
+      "title": "Remove social media links from the contact section as they are not relevant for a department quiz event",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-3",
+      "summary": "Weekly Events section with regularly updated events",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Event cards with title, date, description, poster image, and register button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Registration form with Name, Email, Phone, Department fields",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Create a backend data model for events that stores event title, date, description, and poster image URL",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Create a backend data model for registrations that stores registrant name, email, phone, and department",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Quiz competition structure with 3 rounds displayed on the site",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Prize distribution section showing 1st place: 1500rs, 2nd place: 700rs",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Payment integration for 20rs registration fee with QR scanner support",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Update contact section with coordinator email (divyasri@gmail.com), phone (7670936191), and location (Lab 402, IIT)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-23",
+      "summary": "Update backend Registration data model to include payment status and payment verification fields",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "College Event Club",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

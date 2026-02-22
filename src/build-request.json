@@ -1,0 +1,170 @@
+{
+  "kind": "build_request",
+  "title": "Convert to department quiz event with payment integration",
+  "projectName": "Quiz Competition Portal",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "text": "Update the hero section to reflect a department-level quiz competition instead of a campus-wide club, changing branding from 'Campus Events Club' to department-specific quiz event branding",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-10"
+        ],
+        "quotes": [
+          "its not a club ....and its not campus wide ...its department wise"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section no longer references 'club' or 'campus-wide'",
+        "Header clearly identifies this as a department quiz competition"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Replace the About section with quiz competition details describing the 3-round format",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-10"
+        ],
+        "quotes": [
+          "the event is a quiz in 3 rounds"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section clearly outlines the 3-round quiz structure",
+        "Removed generic club mission content"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Add a prize distribution section displaying 1st place: 1500rs, 2nd place: 700rs with clear visual hierarchy",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-10"
+        ],
+        "quotes": [
+          "the price will be given as 1-1500rs 2-700"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Prize amounts are prominently displayed",
+        "1st place shows 1500rs",
+        "2nd place shows 700rs",
+        "Clear labels for each prize tier"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Update the registration form to include a payment step requiring 20rs registration fee payment with QR code scanner support for payment verification",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-10"
+        ],
+        "quotes": [
+          "for registration the payment has to be done and scanner will be given and each participant will have to pay the registration fee of 20rs"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Registration form clearly states 20rs fee requirement",
+        "Payment verification step included in registration flow",
+        "QR code displayed for payment scanning",
+        "Registration cannot complete without payment confirmation"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Update backend Registration data model to include payment status and payment verification fields",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-10"
+        ],
+        "quotes": [
+          "for registration the payment has to be done"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Registration type includes payment status field",
+        "Backend validates payment before accepting registration",
+        "Payment verification data stored with registration"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Update contact section with coordinator email: divyasri@gmail.com, phone: 7670936191, and location: Lab 402, IIT",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-10"
+        ],
+        "quotes": [
+          "event coordinator email-divyasri@gmail.com phone - 7670936191  location -lab402 that's iit"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact email displays divyasri@gmail.com",
+        "Phone number shows 7670936191",
+        "Location shows Lab 402, IIT",
+        "All contact details are clickable/actionable where appropriate"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Remove or repurpose the Weekly Events section since this is a single quiz competition event, not multiple recurring events",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-10"
+        ],
+        "quotes": [
+          "its not a club",
+          "the event is a quiz"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Weekly events section removed or converted to single event display",
+        "UI reflects single competition focus"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Remove social media links from the contact section as they are not relevant for a department quiz event",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-10"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Facebook, Instagram, X, LinkedIn links removed",
+        "Contact section focuses on event coordinator details only"
+      ]
+    }
+  ],
+  "constraints": [
+    "Payment integration must use a simple QR code approach compatible with Internet Computer infrastructure",
+    "Do not integrate external payment gateways like Stripe or PayPal",
+    "Maintain single-actor backend architecture",
+    "Keep dark theme with blue highlights"
+  ],
+  "nonGoals": [
+    "Real-time payment processing with external APIs",
+    "Multiple event management features",
+    "Club membership functionality",
+    "Social media integration",
+    "Advanced payment reconciliation systems"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Quiz competition banner image showing quiz theme with rounds concept (quiz-banner.dim_1200x400.png)",
+      "QR code placeholder for payment scanning (payment-qr.dim_300x300.png)",
+      "Prize trophy or medal icon for prize section (prize-icon.dim_200x200.png)"
+    ],
+    "edits": []
+  }
+}

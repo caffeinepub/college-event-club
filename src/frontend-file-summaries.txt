@@ -1,0 +1,19 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the quiz competition sections including Hero, About, PrizeSection, Registration, Gallery, Contact, and Footer without the WeeklyEvents component or data initialization.",
+  "frontend/src/components/Hero.tsx": "Hero section component displaying the department quiz competition branding with quiz banner image, IIT location, and 3-round competition highlights.",
+  "frontend/src/components/About.tsx": "About section component explaining the 3-round quiz competition format with cards for Prelims, Rapid Fire, and Finals rounds.",
+  "frontend/src/components/WeeklyEvents.tsx": "Events section component that fetches and displays upcoming events in a responsive grid layout with loading states.",
+  "frontend/src/components/EventCard.tsx": "Individual event card component displaying event poster, title, date, description, and registration button with hover effects.",
+  "frontend/src/components/Registration.tsx": "Registration form component with two-step flow: participant details collection and payment verification with QR code display, transaction ID input, and optional QR scanner integration.",
+  "frontend/src/components/Gallery.tsx": "Gallery section component that fetches and displays past event photos in a responsive grid with hover effects.",
+  "frontend/src/components/Contact.tsx": "Contact section component displaying event coordinator details (divyasri@gmail.com, 7670936191, Lab 402 IIT) without social media links.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright information and attribution link to caffeine.ai with UTM tracking parameters.",
+  "frontend/src/hooks/useEvents.ts": "React Query hook for fetching events from the backend using the getEvents() method.",
+  "frontend/src/hooks/useRegistration.ts": "React Query mutation hook for submitting registration data to the backend including payment method and transaction ID parameters.",
+  "frontend/src/hooks/useGallery.ts": "React Query hook for fetching gallery images from the backend using the getGallery() method.",
+  "frontend/src/hooks/useInitializeData.ts": "Hook that initializes the backend with sample events and gallery images on first load if data doesn't exist.",
+  "frontend/src/index.css": "Global styles with OKLCH color system implementing dark theme with blue highlights for the college event club aesthetic.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom color tokens, border radius, and Inter font family for consistent design system.",
+  "frontend/src/components/PrizeSection.tsx": "Prize section component displaying the prize distribution with 1st place (₹1,500) and 2nd place (₹700) in visually prominent cards with gradient effects.",
+  "frontend/src/components/PaymentScanner.tsx": "Dedicated payment scanner component using useQRScanner hook to scan transaction IDs from payment receipts with camera preview, controls, and error handling."
+}

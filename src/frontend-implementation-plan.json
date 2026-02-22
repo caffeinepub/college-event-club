@@ -1,0 +1,133 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Convert to department quiz event with payment integration",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "summary": "Update hero section branding from campus club to department quiz competition",
+      "acceptanceCriteria": [
+        "Hero section no longer references 'club' or 'campus-wide'",
+        "Header clearly identifies this as a department quiz competition"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Replace 'Campus Events Club' and 'Tech Valley University' references with department quiz competition branding. Update the banner to use the generated quiz-banner image at frontend/public/assets/generated/quiz-banner.dim_1200x400.png. Remove club logo and update heading, subheading, and call-to-action text to reflect a quiz competition event rather than a club."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Replace About section with quiz competition details describing 3-round format",
+      "acceptanceCriteria": [
+        "Section clearly outlines the 3-round quiz structure",
+        "Removed generic club mission content"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/About.tsx",
+          "operation": "modify",
+          "description": "Replace club mission content with quiz competition details. Update section heading to 'Competition Format' or similar. Replace the three feature cards (Community, Growth, Innovation) with three cards describing the 3 rounds of the quiz competition. Keep the card layout structure but update content to be quiz-specific."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Add prize distribution section displaying 1st place: 1500rs, 2nd place: 700rs",
+      "acceptanceCriteria": [
+        "Prize amounts are prominently displayed",
+        "1st place shows 1500rs",
+        "2nd place shows 700rs",
+        "Clear labels for each prize tier"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/PrizeSection.tsx",
+          "operation": "create",
+          "description": "Create new prize section component displaying prize distribution with clear visual hierarchy. Show 1st place (1500rs) and 2nd place (700rs) with prominent styling. Use the generated prize-icon image at frontend/public/assets/generated/prize-icon.dim_200x200.png for visual enhancement. Style cards with hover effects consistent with existing design system."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the new PrizeSection component in the appropriate location within the page flow, positioned after the About section and before the Events/Registration sections."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Update registration form to include payment step with QR code scanner for 20rs fee verification",
+      "acceptanceCriteria": [
+        "Registration form clearly states 20rs fee requirement",
+        "Payment verification step included in registration flow",
+        "QR code displayed for payment scanning",
+        "Registration cannot complete without payment confirmation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Registration.tsx",
+          "operation": "modify",
+          "description": "Add payment step to registration flow requiring 20rs fee. Display the static QR code image from frontend/public/assets/generated/payment-qr.dim_300x300.png for payment. Add a payment verification section that uses the qr-code component's useQRScanner hook to scan payment confirmation. Verify the component's usage instructions before implementing. Include transaction ID field for payment confirmation. Update form validation to require payment verification before submission. Pass paymentMethod and transactionId to the backend registration call."
+        },
+        {
+          "path": "frontend/src/components/PaymentScanner.tsx",
+          "operation": "create",
+          "description": "Create a dedicated payment scanner component using the qr-code component's useQRScanner hook. Verify the component's usage instructions before implementing. Implement camera preview with start/stop/switch controls. Display scanned QR results and allow users to confirm the scanned transaction ID. Handle scanner errors appropriately and provide user feedback. Export the scanned transaction ID to parent component via callback."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Ensure Registration component is properly wired with updated props if needed for payment flow."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Update contact section with coordinator details: divyasri@gmail.com, 7670936191, Lab 402 IIT",
+      "acceptanceCriteria": [
+        "Contact email displays divyasri@gmail.com",
+        "Phone number shows 7670936191",
+        "Location shows Lab 402, IIT",
+        "All contact details are clickable/actionable where appropriate"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "modify",
+          "description": "Update coordinator details to show email: divyasri@gmail.com, phone: 7670936191, and location: Lab 402, IIT. Ensure email and phone are clickable (mailto: and tel: links respectively)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Remove Weekly Events section since this is a single quiz competition event",
+      "acceptanceCriteria": [
+        "Weekly events section removed or converted to single event display",
+        "UI reflects single competition focus"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Remove the WeeklyEvents component import and rendering from the App component. Remove or comment out the useInitializeData hook call since sample events are no longer needed for a single quiz competition."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Remove social media links from contact section",
+      "acceptanceCriteria": [
+        "Facebook, Instagram, X, LinkedIn links removed",
+        "Contact section focuses on event coordinator details only"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "modify",
+          "description": "Remove all social media links (Facebook, Instagram, X, LinkedIn) and their associated icons from the contact section. Keep only the event coordinator contact details (email, phone, location)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-hero-section-to-reflect-a-department-level-quiz-competition-instead-of-a-campus-wide-club-changing-branding-from-campus-events-club-to-department-specific-quiz-event-branding",
+      "featureTitle": "Update the hero section to reflect a department-level quiz competition instead of a campus-wide club, changing branding from 'Campus Events Club' to department-specific quiz event branding",
+      "files": [
+        "frontend/src/components/Hero.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "qr-code@1.0.0",
+        "camera@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-replace-the-about-section-with-quiz-competition-details-describing-the-3-round-format",
+      "featureTitle": "Replace the About section with quiz competition details describing the 3-round format",
+      "files": [
+        "frontend/src/components/About.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "qr-code@1.0.0",
+        "camera@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-prize-distribution-section-displaying-1st-place-1500rs-2nd-place-700rs-with-clear-visual-hierarchy",
+      "featureTitle": "Add a prize distribution section displaying 1st place: 1500rs, 2nd place: 700rs with clear visual hierarchy",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/PrizeSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "qr-code@1.0.0",
+        "camera@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-registration-form-to-include-a-payment-step-requiring-20rs-registration-fee-payment-with-qr-code-scanner-support-for-payment-verification",
+      "featureTitle": "Update the registration form to include a payment step requiring 20rs registration fee payment with QR code scanner support for payment verification",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/PaymentScanner.tsx",
+        "frontend/src/components/Registration.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "qr-code@1.0.0",
+        "camera@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-contact-section-with-coordinator-email-divyasri-gmail-com-phone-7670936191-and-location-lab-402-iit",
+      "featureTitle": "Update contact section with coordinator email: divyasri@gmail.com, phone: 7670936191, and location: Lab 402, IIT",
+      "files": [
+        "frontend/src/components/Contact.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "qr-code@1.0.0",
+        "camera@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-remove-or-repurpose-the-weekly-events-section-since-this-is-a-single-quiz-competition-event-not-multiple-recurring-events",
+      "featureTitle": "Remove or repurpose the Weekly Events section since this is a single quiz competition event, not multiple recurring events",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "qr-code@1.0.0",
+        "camera@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-remove-social-media-links-from-the-contact-section-as-they-are-not-relevant-for-a-department-quiz-event",
+      "featureTitle": "Remove social media links from the contact section as they are not relevant for a department quiz event",
+      "files": [
+        "frontend/src/components/Contact.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "qr-code@1.0.0",
+        "camera@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
